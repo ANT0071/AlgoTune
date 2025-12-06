@@ -6,7 +6,7 @@ aenum==3.1.16
     # via dace
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.4
+aiohttp==3.12.14
     # via litellm
 aiosignal==1.3.2
     # via aiohttp
@@ -311,7 +311,7 @@ pandas==2.2.3
     #   ortools
 partd==1.4.2
     # via dask
-pillow==11.2.1
+pillow==11.3.0
     # via algotune (pyproject.toml)
 platformdirs==4.3.8
     # via pylint
@@ -388,7 +388,7 @@ referencing==0.36.2
     #   jsonschema-specifications
 regex==2024.11.6
     # via tiktoken
-requests==2.32.3
+requests==2.32.4
     # via
     #   google-api-core
     #   huggingface-hub
@@ -455,7 +455,7 @@ toolz==1.0.0
     # via
     #   dask
     #   partd
-torch==2.7.0
+torch==2.8.0
     # via algotune (pyproject.toml)
 tqdm==4.67.1
     # via
@@ -485,7 +485,7 @@ tzdata==2025.2
     # via pandas
 uritemplate==4.1.1
     # via google-api-python-client
-urllib3==2.4.0
+urllib3==2.6.0
     # via requests
 wadler-lindig==0.1.6
     # via
